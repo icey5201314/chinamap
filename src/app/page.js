@@ -2,6 +2,8 @@ import ChinaMap from "@/components/ChinaMap";
 import { Map, Activity } from "lucide-react";
 import { prisma } from "@/lib/prisma";
 
+export const dynamic = 'force-dynamic';
+
 export default async function Home() {
   // Fetch from Prisma ORM directly inside Server Component
   const citiesRaw = await prisma.city.findMany();
