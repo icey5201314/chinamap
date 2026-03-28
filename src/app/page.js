@@ -33,7 +33,6 @@ export default async function Home() {
           </div>
           <div className="text-right">
             <p className="text-sm font-medium text-slate-400">数据最后更新: <span className="text-slate-700">{new Date().toISOString().slice(0, 7)}</span></p>
-            <p className="text-sm font-medium text-slate-400">数据来源: <span className="text-blue-600 hover:underline cursor-pointer">SQLite Database</span></p>
           </div>
         </header>
 
